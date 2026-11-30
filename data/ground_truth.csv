@@ -1,0 +1,9 @@
+image,defect_x,defect_y,defect_width,defect_height,defect_type
+page_01.pgm,112,112,64,64,bright patch
+page_02.pgm,176,112,64,64,dark patch
+page_03.pgm,240,112,64,64,bright patch
+page_04.pgm,304,112,64,64,dark patch
+page_05.pgm,112,184,64,64,bright patch
+page_06.pgm,176,184,64,64,dark patch
+page_07.pgm,240,184,64,64,bright patch
+page_08.pgm,304,184,64,64,dark patch

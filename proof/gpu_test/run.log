@@ -1,0 +1,12 @@
+Found 8 images
+Mode: both, tile size: 16, context radius: 6, threshold: 24
+Ground truth: data/ground_truth.csv
+Processed page_01.pgm with 14 flagged tiles, pixel recall 0.875, tile recall 0.875, CPU and GPU flag mismatches 0
+Processed page_02.pgm with 16 flagged tiles, pixel recall 1.000, tile recall 1.000, CPU and GPU flag mismatches 0
+Processed page_03.pgm with 13 flagged tiles, pixel recall 0.812, tile recall 0.812, CPU and GPU flag mismatches 0
+Processed page_04.pgm with 16 flagged tiles, pixel recall 1.000, tile recall 1.000, CPU and GPU flag mismatches 0
+Processed page_05.pgm with 10 flagged tiles, pixel recall 0.625, tile recall 0.500, CPU and GPU flag mismatches 0
+Processed page_06.pgm with 13 flagged tiles, pixel recall 0.781, tile recall 0.650, CPU and GPU flag mismatches 0
+Processed page_07.pgm with 12 flagged tiles, pixel recall 0.750, tile recall 0.600, CPU and GPU flag mismatches 0
+Processed page_08.pgm with 14 flagged tiles, pixel recall 0.812, tile recall 0.700, CPU and GPU flag mismatches 0
+Results saved in "proof/gpu_test"

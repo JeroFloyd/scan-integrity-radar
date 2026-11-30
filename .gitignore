@@ -1,0 +1,4 @@
+bin/scan_integrity
+*.o
+__pycache__/
+*.pyc

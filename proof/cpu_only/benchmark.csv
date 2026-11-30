@@ -1,0 +1,9 @@
+image,width,height,tile_count,flagged_tiles,cpu_mean_ms,gpu_h2d_ms,gpu_kernel_ms,gpu_d2h_ms,gpu_total_event_ms,max_score_error,flag_mismatches
+page_01.pgm,512,512,1024,14,0.2992,,,,,,
+page_02.pgm,512,512,1024,16,0.3016,,,,,,
+page_03.pgm,512,512,1024,13,0.3027,,,,,,
+page_04.pgm,512,512,1024,16,0.3120,,,,,,
+page_05.pgm,512,512,1024,10,0.3016,,,,,,
+page_06.pgm,512,512,1024,13,0.3017,,,,,,
+page_07.pgm,512,512,1024,12,0.3023,,,,,,
+page_08.pgm,512,512,1024,14,0.2997,,,,,,

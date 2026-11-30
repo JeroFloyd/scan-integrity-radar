@@ -1,0 +1,15 @@
+metric,value
+mode,both
+images_processed,8
+iterations,5
+batch_size,2
+streams,2
+tile_size,16
+context_radius,6
+threshold,24
+cpu_dataset_compute_mean_ms,2.5229
+gpu_dataset_pipeline_mean_ms,0.4451
+gpu_throughput_megapixels_per_second,4711.2041
+cpu_compute_over_gpu_pipeline_ratio,5.6677
+maximum_cpu_gpu_score_difference,0.0000
+cpu_gpu_flag_mismatches,0

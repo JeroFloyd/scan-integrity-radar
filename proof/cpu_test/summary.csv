@@ -1,0 +1,10 @@
+metric,value
+mode,cpu
+images_processed,8
+iterations,3
+batch_size,2
+streams,2
+tile_size,16
+context_radius,6
+threshold,24
+cpu_dataset_compute_mean_ms,2.5047

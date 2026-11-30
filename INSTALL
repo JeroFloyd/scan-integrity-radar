@@ -1,0 +1,65 @@
+Scan Integrity Radar installation
+
+Requirements
+
+1. Linux or WSL with an NVIDIA GPU driver for GPU mode
+2. The NVIDIA CUDA Toolkit with nvcc
+3. GNU Make and a C++17 host compiler
+4. Python 3 to create the sample pages
+
+The CUDA source compiled in the available workspace with CUDA Toolkit
+12.4.131 and GNU C++ 15.2.0. The NVIDIA driver could not be reached there, so
+GPU execution was not tested in that environment.
+
+Build
+
+Open a terminal in this folder and run:
+
+make
+
+The default target is sm_89 for the RTX 4050 used for this project. The target
+can be changed on the build command. Use the compute capability supported by
+your GPU and CUDA Toolkit. For example:
+
+make CUDA_ARCH=sm_75
+
+The program uses standard C++ libraries and the CUDA Runtime. There are no
+extra libraries to copy into lib.
+
+Create the sample pages
+
+python3 src/make_samples.py --output data
+
+This recreates the eight default pages and the ground truth CSV. It produces
+the same image bytes each time.
+
+Run the full project
+
+./run.sh
+
+The default run builds the program, runs both the CPU and CUDA paths, performs
+one warm up iteration and five measured iterations, then saves the images,
+CSV files, summary, and run log in proof.
+
+Run the CPU reference without a working NVIDIA driver
+
+./run.sh --mode cpu --output proof/cpu_only --iterations 3
+
+The output folder can be changed with --output. The run script puts run.log in
+that same folder.
+
+Use another input or change the settings
+
+./run.sh --input data --output proof --mode both --tile 16 \
+  --context-radius 6 --threshold 24 --batch-size 2 --streams 2 --benchmark
+
+The input can be one PGM file or a folder of PGM files. Ground truth is read
+from ground_truth.csv beside the input when that file is present. To choose a
+different label file, add --ground-truth PATH.
+
+Other options
+
+Run ./bin/scan_integrity --help to see all command line options.
+
+make clean removes only bin/scan_integrity. It does not remove sample images,
+source code, or proof files.
